@@ -23,7 +23,8 @@
     "clsx": "^2.0.0",
     "prism-react-renderer": "^2.3.0",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "react-dom": "^19.0.0",
+    "html-minifier-terser": "file:./html-passthrough"
   },
   "devDependencies": {
     "@docusaurus/module-type-aliases": "3.10.1",
@@ -57,6 +58,7 @@
     },
     "svgo": {
       "css-select": "7.0.0"
-    }
+    },
+    "html-minifier-terser": "$html-minifier-terser"
   }
 }
